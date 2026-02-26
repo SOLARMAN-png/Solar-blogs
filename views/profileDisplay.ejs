@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Profile Display</title>
+  </head>
+  <body style="background-color: cornsilk; text-align: center; padding: 50px">
+    <div
+      class="profileDisplay-container"
+      style="
+        max-width: 600px;
+        width: 600px;
+        min-height: 500px;
+        height: 500px;
+        margin: 30px auto;
+        padding: 30px;
+        border: 1px solid #ddd;
+        border-radius: 8px;
+        background-color: white;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+      "
+    >
+      <h2
+        class="profileDisplay-title"
+        style="
+          text-align: center;
+          margin: 25px auto 60px auto;
+          font-size: 2em;
+          color: #333;
+        "
+      >
+        User's Profile
+      </h2>
+      <div class="profileDisplay-info">
+        <% if (user.profilePicture) { %>
+        <img
+          src="<%= user.profilePicture %>"
+          alt="Profile Picture"
+          style="
+            max-width: 150px;
+            max-height: 150px;
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+          "
+        />
+        <% } %>
+        <p><strong>Name:</strong> <%= user.fullName %></p>
+        <p><strong>Email:</strong> <%= user.email %></p>
+        <p><strong>Gender:</strong> <%= user.gender %></p>
+        <p><strong>Age:</strong> <%= user.age %></p>
+        <p><strong>Bio:</strong> <%= user.bio %></p>
+      </div>
+      <div>
+        <a
+          href="/profile/<%= user._id %>/edit"
+          style="
+            width: 15px;
+            height: 7px;
+            padding: 5px;
+            background-color: blue;
+            color: white;
+            border-radius: 3px;
+            text-decoration: none;
+          "
+          >Edit Profile</a
+        >
+        <a
+          href="/"
+          style="
+            width: 15px;
+            height: 7px;
+            padding: 5px;
+            background-color: blue;
+            color: white;
+            border-radius: 3px;
+            text-decoration: none;
+          "
+          >Go Home</a
+        >
+      </div>
+    </div>
+  </body>
+</html>

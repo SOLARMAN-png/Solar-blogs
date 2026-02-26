@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Profile Exists</title>
+  </head>
+  <body style="background-color: cornsilk; text-align: center; padding: 50px">
+    <div
+      class="profileExists-container"
+      style="
+        max-width: 600px;
+        min-height: 200px;
+        margin: 70px auto;
+        padding: 30px;
+        border: 1px solid #ddd;
+        border-radius: 8px;
+        background-color: cornsilk;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        text-align: center;
+      "
+    >
+      <h2 style="padding-top: 40px">
+        A profile already exists for this account.
+      </h2>
+      <a
+        href="/"
+        style="
+          width: 15px;
+          height: 7px;
+          background-color: blue;
+          color: white;
+          padding: 5px;
+          border-radius: 3px;
+          text-decoration: none;
+        "
+        >Go Home</a
+      >
+      <a
+        href="/profile/<%= user._id %>"
+        style="
+          width: 15px;
+          height: 7px;
+          background-color: blue;
+          color: white;
+          padding: 5px;
+          border-radius: 3px;
+          text-decoration: none;
+        "
+        >View Profile</a
+      >
+    </div>
+  </body>
+</html>

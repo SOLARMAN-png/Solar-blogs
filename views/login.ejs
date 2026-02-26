@@ -1,0 +1,29 @@
+<html lang="en">
+  <%- include("./partials/head.ejs") %>
+
+  <body>
+    <div class="registerContainer">
+      <h2 class="loginPage-title">Login</h2>
+      <form action="/login" method="POST">
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required />
+        </div>
+
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input type="password" id="password" name="password" required />
+        </div>
+        <button type="submit" class="loginPage-loginButton">Login</button>
+        <div class="loginPage-forgotPasswordContainer">
+          <p>forgotten password?</p>
+          <a href="/recoverPassword">click here</a>
+        </div>
+        <p class="loginPage-note">
+          By clicking on the login button, you simple agree to the <br />terms
+          and condition on this site
+        </p>
+      </form>
+    </div>
+  </body>
+</html>

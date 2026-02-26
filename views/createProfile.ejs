@@ -1,0 +1,80 @@
+<html lang="en">
+  <%- include("./partials/head.ejs") %>
+
+  <body style="background-color: cornsilk; text-align: center; padding: 50px">
+    <%- include("./partials/nav.ejs") %>
+
+    <div
+      class="createProfile-container"
+      style="
+        max-width: 500px;
+        min-height: 450px;
+        width: 500px;
+        height: 450px;
+        margin: auto 0 auto 10px;
+        padding: 30px;
+        border: 1px solid cornsilk;
+        border-radius: 8px;
+        background-color: cornsilk;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+      "
+    >
+      <form action="/createProfile" method="POST" enctype="multipart/form-data">
+        <div class="form-group" style="margin-bottom: 40px">
+          <label for="profile-picture">Profile Picture:</label>
+          <input
+            type="file"
+            id="profile-picture"
+            name="profile-picture"
+            accept="image/*"
+          />
+        </div>
+
+        <div class="form-group" style="margin-bottom: 40px">
+          <label for="fullName">Full Name:</label>
+          <input type="text" id="fullName" name="fullName" required />
+        </div>
+
+        <div class="form-group" style="margin-bottom: 40px">
+          <label for="profile-email">Email:</label>
+          <input
+            type="email"
+            id="profile-email"
+            name="profile-email"
+            required
+          />
+        </div>
+
+        <div class="form-group" style="margin-bottom: 40px">
+          <label for="gender">Gender:</label>
+          <input type="text" id="gender" name="gender" />
+        </div>
+
+        <div class="form-group" style="margin-bottom: 40px">
+          <label for="age">Age:</label>
+          <input type="number" id="age" name="age" />
+        </div>
+
+        <div class="form-group" style="margin-bottom: 40px">
+          <label for="bio">Bio:</label>
+          <textarea id="bio" name="bio"></textarea>
+        </div>
+
+        <button
+          type="submit"
+          style="
+            background-color: blue;
+            color: white;
+            padding: 10px;
+            border: none;
+            border-radius: 4px;
+          "
+        >
+          Create Profile
+        </button>
+      </form>
+    </div>
+
+    <%- include("./partials/footer.ejs") %>
+  </body>
+</html>

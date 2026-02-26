@@ -1,0 +1,45 @@
+<html lang="en">
+  <%- include("./partials/head.ejs") %>
+
+  <body>
+    <%- include("./partials/nav.ejs") %>
+
+    <div class="createBlog-contentDiv">
+      <form action="/blogs/create" method="POST">
+        <div class="blogCreate-formGroup">
+          <label for="title">Blog title:</label>
+          <input type="text" id="title" name="title" required />
+        </div>
+
+        <div class="blogCreate-formGroup">
+          <label for="snippet">Blog snippet:</label>
+          <input type="text" id="snippet" name="snippet" required />
+        </div>
+
+        <div class="blogCreate-formGroup">
+          <label for="body">Blog body:</label>
+          <textarea id="body" name="body" required></textarea>
+        </div>
+
+        <button
+          type="submit"
+          style="
+            width: 70px;
+            height: 30px;
+            padding: 3px;
+            background-color: red;
+            color: white;
+            border-radius: 3px;
+            border: none;
+            margin-top: 10px;
+            cursor: pointer;
+          "
+        >
+          Submit
+        </button>
+      </form>
+    </div>
+
+    <%- include("./partials/footer.ejs") %>
+  </body>
+</html>
